@@ -404,6 +404,11 @@
       "iv": null,
       "hv": null,
       "price": null
+    },
+    "2026-12-09": {
+      "iv": null,
+      "hv": 122.2,
+      "price": null
     }
   },
   "GOOGL": {
@@ -810,6 +815,11 @@
     "2026-12-08": {
       "iv": null,
       "hv": null,
+      "price": null
+    },
+    "2026-12-09": {
+      "iv": null,
+      "hv": 55.99,
       "price": null
     }
   },
@@ -1218,6 +1228,11 @@
       "iv": null,
       "hv": null,
       "price": null
+    },
+    "2026-12-09": {
+      "iv": null,
+      "hv": 71.78,
+      "price": null
     }
   },
   "QQQ": {
@@ -1625,6 +1640,11 @@
       "iv": null,
       "hv": null,
       "price": null
+    },
+    "2026-12-09": {
+      "iv": null,
+      "hv": 42.04,
+      "price": null
     }
   },
   "PLTR": {
@@ -1826,6 +1846,11 @@
     "2026-12-08": {
       "iv": null,
       "hv": null,
+      "price": null
+    },
+    "2026-12-09": {
+      "iv": null,
+      "hv": 66.41,
       "price": null
     }
   },
@@ -2234,6 +2259,11 @@
       "iv": null,
       "hv": null,
       "price": null
+    },
+    "2026-12-09": {
+      "iv": null,
+      "hv": 36.7,
+      "price": null
     }
   },
   "AMZN": {
@@ -2640,6 +2670,11 @@
     "2026-12-08": {
       "iv": null,
       "hv": null,
+      "price": null
+    },
+    "2026-12-09": {
+      "iv": null,
+      "hv": 41.28,
       "price": null
     }
   },
@@ -3048,6 +3083,11 @@
       "iv": null,
       "hv": null,
       "price": null
+    },
+    "2026-12-09": {
+      "iv": null,
+      "hv": 122.14,
+      "price": null
     }
   },
   "META": {
@@ -3454,6 +3494,11 @@
     "2026-12-08": {
       "iv": null,
       "hv": null,
+      "price": null
+    },
+    "2026-12-09": {
+      "iv": null,
+      "hv": 44.16,
       "price": null
     }
   },
@@ -3862,6 +3907,11 @@
       "iv": null,
       "hv": null,
       "price": null
+    },
+    "2026-12-09": {
+      "iv": null,
+      "hv": 27.16,
+      "price": null
     }
   },
   "AAPL": {
@@ -4268,6 +4318,11 @@
     "2026-12-08": {
       "iv": null,
       "hv": null,
+      "price": null
+    },
+    "2026-12-09": {
+      "iv": null,
+      "hv": 24.76,
       "price": null
     }
   },
@@ -4676,6 +4731,11 @@
       "iv": null,
       "hv": null,
       "price": null
+    },
+    "2026-12-09": {
+      "iv": null,
+      "hv": 27.5,
+      "price": null
     }
   },
   "NVDA": {
@@ -5082,6 +5142,11 @@
     "2026-12-08": {
       "iv": null,
       "hv": null,
+      "price": null
+    },
+    "2026-12-09": {
+      "iv": null,
+      "hv": 107.31,
       "price": null
     }
   },
@@ -5490,6 +5555,11 @@
       "iv": null,
       "hv": null,
       "price": null
+    },
+    "2026-12-09": {
+      "iv": null,
+      "hv": 43.03,
+      "price": null
     }
   },
   "NFLX": {
@@ -5896,6 +5966,11 @@
     "2026-12-08": {
       "iv": null,
       "hv": null,
+      "price": null
+    },
+    "2026-12-09": {
+      "iv": null,
+      "hv": 30.95,
       "price": null
     }
   }
